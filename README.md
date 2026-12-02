@@ -36,7 +36,7 @@
 class SoufianeLamribah:
     def __init__(self):
         self.role = "Software Engineering Student 🎓"
-        self.location = "Morocco 🇲🇦"
+        self.location = "FRANCE"
         self.current_project = "Quick Response Management System"
         self.tech_stack = ["FastAPI", "Angular", "Python", "PostgreSQL"]
         self.passion = "Solving real-world problems with elegant code"
