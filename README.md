@@ -207,7 +207,7 @@ console.log("Let's build something amazing together! 🚀");
 ### 🎯 Quick Stats
 
 <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-brightgreen?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Lives-Morocco-success?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Lives-France-success?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Languages-Python%20%7C%20TypeScript%20%7C%20C%23-blue?style=for-the-badge" />
 
 ---
